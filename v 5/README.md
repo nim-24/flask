@@ -4,7 +4,7 @@
 
 ## Запуск
 
-Из папки `v 5` установите Flask, затем flask --app flaskr run --debug
+flask --app flaskr run --debug
 
 ## Реализовано
 
