@@ -4,7 +4,7 @@
 
 ## Запуск
 
-Из папки `v 5` установите Flask, затем задайте `FLASK_APP=flaskr` и выполните `flask init-db`, после чего `flask run`.
+Из папки `v 5` установите Flask, затем flask --app flaskr run --debug
 
 ## Реализовано
 
