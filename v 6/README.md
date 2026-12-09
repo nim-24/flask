@@ -8,7 +8,7 @@
 
 ```powershell
 flask --app flaskr init-db
-flask --app flaskr run
+flask --app flaskr run--debug
 ```
 
 База создаётся по `flaskr/schema.sql`; все необходимые таблицы, включая `tags`, `post_tags` и `likes`, описаны в схеме.
